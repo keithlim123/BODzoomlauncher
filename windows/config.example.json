@@ -1,0 +1,8 @@
+{
+  "meeting_url": "https://zoom.us/j/12345678901",
+  "timezone": "Asia/Taipei",
+  "hour": 0,
+  "minute": 0,
+  "window_minutes": 10,
+  "transport": "native"
+}

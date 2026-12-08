@@ -1,0 +1,6 @@
+config.json
+logs/
+*.log
+*.app/
+__pycache__/
+.DS_Store
